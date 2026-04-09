@@ -1,16 +1,27 @@
-# React + Vite
+## Cómo correr este proyecto
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Para levantar este proyecto en tu máquina local, sigue estos pasos:
 
-Currently, two official plugins are available:
+1.  **Instalar dependencias:**
+    Abre una terminal en la raíz del proyecto y corre el siguiente comando para instalar todas las dependencias necesarias.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+    ```bash
+    npm install
+    ```
 
-## React Compiler
+2.  **Iniciar el servidor de desarrollo:**
+    Una vez que las dependencias se hayan instalado, puedes iniciar el servidor de desarrollo con este comando:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+    ```bash
+    npm run dev
+    ```
 
-## Expanding the ESLint configuration
+    Esto levantará la aplicación en modo de desarrollo y podrás verla en tu navegador, generalmente en `http://localhost:5173`. El servidor se recargará automáticamente cada vez que hagas un cambio en el código.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Este README fue generado con IA. 
+Lo unica parte de codigo generada por IA por ahora fue el siguiente: 
+```js
+total.toLocaleString('es-CL', { style: 'currency', currency: 'CLP'
+ ```
+ 
+Lo demas fue hecho a partir solamente de la documentacion de tailwind, stackoverflow, busqueda en google y documentacion de sheetJS
